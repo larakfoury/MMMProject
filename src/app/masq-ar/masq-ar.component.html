@@ -1,0 +1,84 @@
+
+<link rel="stylesheet" type="text/css" href="../../css/style2.css">
+  <div class="container-fluid header-bk">
+    <div class="container">
+      <div class="row">
+         <div class="col-xxl-9 col-xl-9 col-lg-8 col-md-8 col-sm-8 col-10 text-start ">
+          <div class="language_name ">
+            <ul class="list-unstyled">
+            <li class="list-inline-item nav-item dropdown">
+              <a class="name-lara nav-link dropdown-toggle draw-border" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false"><i class="fa-solid fa-user"></i> superadmin</a>
+              <ul class="dropdown-menu text-end">
+                <li><a class="dropdown-item" href="#">كلمة السر</a></li>                
+                <li><a class="dropdown-item" href="/">خروج </a></li>  
+              </ul>
+            </li>
+             <li class="list-inline-item nav-item dropdown">
+              <a class="nav-link dropdown-toggle draw-border" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false"> <i class="fa-solid fa-globe"></i> Language</a>
+              <ul class="dropdown-menu text-end">
+                <li><a class="dropdown-item" href="#">English</a></li>
+                <li><a class="dropdown-item" href="#">Arabic</a></li>
+
+              </ul>
+            </li>
+
+
+          </ul>
+        </div>
+      </div>
+      <div class="col-xxl-3 col-xl-3 col-lg-4 col-md-4 col-sm-4 col-2">
+        <img class="img-fluid" src="../../assets/images/logo.png">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- event-page start -->
+
+<div class="container">
+  <div class="row">
+    <div class="col-xxl-12 text-end">
+    <div class="col-xxl-12 text-end">
+      <div class="form-even-name animate__animated animate__slideInRight">
+        <form class="row g-3" (ngSubmit)="onSubmit()" >
+          <div class="col-12">
+                
+            
+            <label for="inputAddress" class="form-label" >البلد:</label>
+    
+            <select id="countryname" formControlName="countryname" class="form-select">
+              <option value="Qatar">قطر</option>
+              <option value="UAE">الامارات العربية المتحدة</option>
+              <option value="mercedes">لبنان</option>
+              <option value="Algeria">الجزائر</option>
+              </select>
+            </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- event-page end -->
+<!-- fotter-start -->
+
+<div class="container-fluid foter-main d-flex justify-content-start">
+  <div class="container">
+    <div class="row">
+      <div class="col-xxl-12 text-right">
+        <div class="fotter animate__animated animate__rollIn">
+            <div class="float-start d-flex justify-content-start">
+              <button class="btn btn-secondary clos btn-lg px-4 py-2 text-black" type="">إلغاء</button>
+              <button class="btn button-submit btn-lg px-4 py-2 text-black" (click)="onSubmit()">تنكر</button>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+

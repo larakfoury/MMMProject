@@ -1,0 +1,68 @@
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إعدادات</title>
+</head>
+<body>
+<div class="table-container">
+<h2>إعدادات</h2>
+<table class="list">
+    <thead>
+      <tr>
+        <th>البلد</th>
+        <th>المجموعة</th>
+        <th>نوع المجموعة</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of list">
+        <td>{{ item.countryname }}</td>
+        <td>{{ item.categoryname }}</td>
+        <td>{{ item.categoryType }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+  <div class="config-container">
+<form [formGroup]="configForm" (ngSubmit)="onSubmit()">
+    <table cellspacing="0" cellpadding="0">
+    <tr>
+      <label for="countryname">البلد:</label>
+      <select id="countryname" formControlName="countryname">
+        <option value="">إختر نوع المجموعة</option>
+        <option *ngFor="let item of list" [value]="item.countryid" >{{ item.countryname }}</option>
+      </select>
+    </tr>
+
+    <tr>
+        
+        <label for="categoryType">نوع المجموعة:</label>
+        <select id="categoryType" formControlName="categoryType">
+          <option value="">إختر نوع المجموعة</option>
+          <option *ngFor="let item of list" [value]="item.countrycategoryid">{{ item.categoryname }}</option>
+        </select>
+      
+</tr>
+    
+    <tr>
+
+            <label for="category">المجموعة:</label>
+            <select id="category" formControlName="category">
+              <option value="">إختر المجموعة</option>
+              <option *ngFor="let category of categories" [value]="category">{{ category }}</option>
+            </select>
+       
+    </tr>
+</table>
+  </form>
+</div>
+<section>
+    <div class="button-section">
+      <button type="submit">إلغاء</button>
+      <button type="submit">حفظ </button>
+    </div>
+  </section>
+
+  </body>
+  </html>

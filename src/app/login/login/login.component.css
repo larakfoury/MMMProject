@@ -1,0 +1,85 @@
+.login-container {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 0px rgb(234, 236, 241) solid;
+    border-radius: 0%;
+    overflow: hidden;
+    box-shadow: 0 5px 10px 0px rgba(20, 20, 20, 0.6);
+    transform: translatey(0px);
+    animation: float 6s ease-in-out infinite;
+
+    background-color: rgb(201, 218, 233);
+  }
+  
+  .login-container h2 {
+    text-align: center;
+  }
+  
+  .login-container div {
+    margin-bottom: 15px;
+  }
+  
+  .login-container label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .login-container input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+  
+  .login-container button {
+    width: 80%;
+	background-color: #ffffff;
+	color: #007CD8;
+	padding: 16px;
+	font-size: 16px;
+	border: 0PX SOLID;
+	cursor: pointer;
+  }
+  
+  .login-container button:hover {
+    background-color: #281481;
+  }
+  
+  #m-section-cover{
+    background: url("../../../assets/images/kpi.svg") no-repeat center center fixed;
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+	
+	 background-size:cover;
+    -webkit-animation: slidein 25s;
+    animation: slidein 30s;
+
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+
+    -webkit-animation-iteration-count: infinite;
+    animation-iteration-count: infinite;
+
+    -webkit-animation-direction: alternate;
+    animation-direction: alternate;
+    margin-top: 5%;
+    padding-bottom: 10%;
+    padding-top: 5%;
+
+    background-repeat: repeat-y;
+        background-position: 0 0;
+        animation: moveBackground 10s linear infinite;
+  }
+  @keyframes moveBackground {
+    0% {
+        background-position: 0 0;
+    }
+    100% {
+        background-position: 0 -100%;
+    }
+}

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" dir="" >
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="../../../node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <link rel="stylesheet" type="text/css" href="../../fonts/stylesheet.css">
+  <link rel="stylesheet" type="text/css" href="../../css/style2.css">
+  <link rel="stylesheet" type="text/css" href="../../font-awsome/web-font/font-web/css/all.css">
+  <link rel="stylesheet" type="text/css" href="../../css/hover.css">
+  <link rel="stylesheet" type="text/css" href="../../../node_modules/animate.css/animate.min.css">
+  <title>Hello, world!</title>
+</head>
+<body>
+  <div class="container-fluid header-bk">
+    <div class="container">
+      <div class="row">
+         <div class="col-xxl-9 col-xl-9 col-lg-8 col-md-8 col-sm-8 col-10 text-start ">
+          <div class="language_name ">
+            <ul class="list-unstyled">
+
+
+
+            <li class="list-inline-item nav-item dropdown">
+              <a class="name-lara nav-link dropdown-toggle draw-border" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false"><i class="fa-solid fa-user"></i> superadmin</a>
+              <ul class="dropdown-menu text-end">
+                <li><a class="dropdown-item" href="/indicator-config"> إعدادات</a></li>
+                <li><a class="dropdown-item" href="/masq_ar">التنكر كبلد</a></li>
+                <li><a class="dropdown-item" href="#">كلمة السر</a></li>                
+                <li><a class="dropdown-item" href="/">خروج </a></li>  
+              </ul>
+            </li>
+             <li class="list-inline-item nav-item dropdown">
+              <a class="nav-link dropdown-toggle draw-border" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false"> <i class="fa-solid fa-globe"></i> Language</a>
+              <ul class="dropdown-menu text-end">
+                <li><a class="dropdown-item" href="#">English</a></li>
+                <li><a class="dropdown-item" href="#">Arabic</a></li>
+
+              </ul>
+            </li>
+
+
+          </ul>
+        </div>
+      </div>
+        <div class="col-xxl-3 col-xl-3 col-lg-4 col-md-4 col-sm-4 col-2">
+          <img class="img-fluid" src="../../assets/images/logo.png">
+        </div>
+       
+    </div>
+  </div>
+</div>
+
+<!-- event-page start -->
+
+<div class="container">
+  <div class="row">
+    <div class="col-xxl-12 text-end">
+      <div class="tabel_list animate__animated animate__slideInLeft">
+        <table class="table  table-hover">
+         <thead>
+          <tr>
+            <th scope="col">البلد</th>
+            <th scope="col">نوع المجموعة</th>
+            <th scope="col">المجموعة</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let item of list">
+                <td>{{ item.countryname }}</td>
+                <td>{{ item.categoryname }}</td>
+                <td>{{ item.categorytype }}</td>
+              </tr>
+        </tbody>
+      </table>
+
+
+
+    </div>
+    <div class="col-xxl-12 text-end">
+      <div class="form-even-name animate__animated animate__slideInRight">
+        <form class="row g-3" (ngSubmit)="onSubmit()">
+          <div class="col-12">
+                
+            
+            <label for="inputAddress" class="form-label" >البلد:</label>
+    
+            <select id="countryname" formControlName="countryname" class="form-select">
+                <option value="">إختر نوع المجموعة</option>
+                <option *ngFor="let item of list" [value]="item.countryid" >{{ item.originaltext }}</option>
+              </select>
+            </div>
+            <div class="col-md-6 evnt-typ">
+
+            
+            <label for="inputEmail4" class="form-label">نوع المجموعة:</label>
+              
+            <select id="categoryType" formControlName="categoryType" class="form-select">
+                <option value="">إختر نوع المجموعة</option>
+                <option *ngFor="let item of list" [value]="item.countrycategoryid">{{ item.categoryname }}</option>
+              </select>
+            </div>
+            <div class="col-md-6 evnt-typ">
+            <label for="inputPassword4" class="form-label" >المجموعة:</label>
+          
+            <select id="category" formControlName="category" class="form-select">
+                <option value="">إختر المجموعة</option>
+                <option *ngFor="let category of categories" [value]="category">{{ category }}</option>
+              </select>
+    </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- event-page end -->
+<!-- fotter-start -->
+
+<div class="container-fluid foter-main d-flex justify-content-start">
+  <div class="container">
+    <div class="row">
+      <div class="col-xxl-12 text-right">
+        <div class="fotter animate__animated animate__rollIn">
+            <div class="float-start d-flex justify-content-start">
+              <button class="btn btn-secondary clos btn-lg px-4 py-2 text-black" type="">إلغاء</button>
+              <button class="btn button-submit btn-lg px-4 py-2 text-black" (click)="onSubmit()">حفظ</button>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- fotter-end -->
+<!-- Optional JavaScript; choose one of the two! -->
+<script src="../../../node_modules\bootstrap\dist\js\bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+<script src="../../../node_modules\jquery\dist\jquery.min.js"></script>
+<!-- Option 1: Bootstrap Bundle with Popper -->
+<script>
+  const notes = document.querySelectorAll('.ani-boxes > div')
+
+  for(var i=0;i<notes.length;i++){
+
+    notes[i].addEventListener('mouseenter',function(e) { 
+      const ani = e.target.dataset.ani;
+      e.target.classList.add('animated', 'infinite', ani);
+      window.setTimeout(function(){
+        e.target.classList.remove('animated', 'infinite', ani);
+      }, 3000);
+    });
+  }
+
+</script>
+
+<script>
+  $(document).ready(() => {
+    $('#link1').click(function (e) {
+      e.target.href = `#${e.target.dataset.link}`
+    });
+    $('#link2').click(function (e) {
+      e.target.href = `#${e.target.dataset.link}`
+    });
+    $('#link3').click(function (e) {
+      e.target.href = `#${e.target.dataset.link}`
+    });
+    $('#link4').click(function (e) {
+      e.target.href = `#${e.target.dataset.link}`
+    });
+    $('#link5').click(function (e) {
+      e.target.href = `#${e.target.dataset.link}`
+    });
+  })
+</script>
+</body>
+</html>

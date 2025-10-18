@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en" ng-app="homearApp">
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="../../../node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <link rel="stylesheet" type="text/css" href="../../fonts/stylesheet.css">
+  <link rel="stylesheet" type="text/css" href="../../css/style2.css">
+  <link rel="stylesheet" type="text/css" href="../../font-awsome/web-font/font-web/css/all.css">
+  <link rel="stylesheet" type="text/css" href="../../css/hover.css">
+  <link rel="stylesheet" type="text/css" href="../../../node_modules/animate.css/animate.min.css">
+  
+  <title>Hello, world!</title>
+</head>
+<body ng-controller="HomeArController" >
+  <div class="container-fluid header-bk" >
+    <div class="container">
+      <div class="row">
+
+       <div class="col-xxl-9 col-xl-9 col-lg-8 col-md-8 col-sm-8 col-10 text-start">
+        <div class="language_name">
+          <ul class="list-unstyled ">
+
+
+            <li class="list-inline-item nav-item dropdown">
+              <a class="name-lara nav-link dropdown-toggle draw-border" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false"><i class="fa-solid fa-user"></i> Lara Kfoury</a>
+              <ul class="dropdown-menu text-end">
+                <li><a class="dropdown-item" href="#">كلمة السر</a></li>                
+                <li><a class="dropdown-item" href="/">خروج </a></li> 
+                
+              </ul>
+            </li>
+            <li class="list-inline-item nav-item dropdown">
+              <a class="nav-link dropdown-toggle draw-border" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false"> <i class="fa-solid fa-globe"></i> Language</a>
+              <ul class="dropdown-menu text-end">
+                <li><a class="dropdown-item" href="#">English</a></li>
+                <li><a class="dropdown-item" href="#">Arabic</a></li>
+
+              </ul>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+      <div class="col-xxl-3 col-xl-3 col-lg-4 col-md-4 col-sm-4 col-2">
+        <img class="img-fluid" src="../../assets/images/logo.png">
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- loop image start -->
+<div class="container">
+  <div class="row">
+
+  <div class="col-xxl-5 col-xl-5 col-lg-5 col-md-5 col-sm-6 col-6 text-end looper ">
+    <!-- Button trigger modal -->
+    <div class="loop-filter text-start">
+      <button type="button " class="btn btn-primary hvr-sweep-to-right" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <i class="fa-solid fa-filter"></i> بحث
+      </button>
+
+      <!-- Modal -->
+      <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="exampleModalLabel"> Filters</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+             <div class="filters-list">
+               <form>
+                <div class="mb-3">
+                  <label for="exampleInputEmail1" class="form-label">الهدف</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected>مجموعة الاهداف</option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label for="exampleInputPassword1" class="form-label">الغاية</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected>مجموعة الغايات</option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="exampleInputPassword1" class="form-label">السؤال</label>
+                  <select class="form-select" aria-label="Default select example">
+                    <option selected>مجموعة الاسئلة</option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
+                    <option value="3">Three</option>
+                  </select>
+                </div>
+
+              </form>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-primary apply">تطبيق</button>
+            <button type="button" class="btn btn-secondary clos" data-bs-dismiss="modal">إغلاق</button>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+   <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-4 col-sm-6 col-6 text-end function-evet destop-ver ps-0">
+    <div>
+      <h2>{{ group }}</h2><h4>{{ goal }}</h4>
+    </div>
+  </div>
+  <div class="col-xxl-3 col-xl-3 col-lg-3 col-md-3 col-sm-3 col-6 mobile-no"></div>
+</div>
+</div>
+
+<!-- loop image end -->
+
+
+<!--slide-leftsec start -->
+<div class="container">
+  <div class="row">
+
+    <div class="col-xxl-12">
+      <div class="left-tabs ">
+        <div class="d-flex align-items-start mobile-full-width">
+
+
+          <div class="tab-content acordians-p text-end animate__animated animate__slideInRight " id="v-pills-tabContent">
+            <div class="tab-pane fade show active" id="v-pills-home" role="tabpanel" aria-labelledby="v-pills-home-tab">
+              <div class="accordion accordion-flush datashw-p" id="accordionFlushExample">
+                <!-- Accordion Item 1 -->
+                <div class="accordion-item" id="home_bk_ar">
+                  <h2 class="accordion-header" id="flush-headingOne">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                      {{target}}
+                    </button>
+                  </h2>
+                  <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                      <div class="row">
+                        <!-- Content -->
+                        <div class="col-xxl-4 col-xl-4 col-md-4 col-lg-4 text-start">
+                          <div class="arrow">
+                            <ul class="list-unstyled">
+                              <li class="list-inline-item"><a href="javascript:void(0);" ng-click="scrollTo(1, 2)" class="link next">&lt;</a> </li>
+                              <li class="list-inline-item"><a href="javascript:void(0);" ng-click="scrollTo(1, 1)" class="link prev">&gt;</a> </li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div class="col-xxl-8 col-xl-8 col-lg-8 col-md-8 col-sm-12 text-end">
+                          <div class="inside-txt">
+                            <form class="row g-3 justify-content-end">
+                              <div class="col-auto question-name">
+                                <label for="inputPassword2" class="visually-hidden">Password</label>
+                                <input type="text" class="form-control" id="inputPassword2" placeholder="ما هو السؤال اليوم">
+                              </div>
+                              <div class="col-auto goto-btn">
+                                <button type="submit" class="btn btn-primary mb-3">Go to</button>
+                              </div>
+                            </form>
+                          </div>
+                        </div>
+
+                        <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                          <div class="question_inside_rightsec">
+                            <div class="yesno-range">
+                              <label>
+                                <input type="radio" name="choice-radio">
+                                Yes
+                              </label>
+                              <label>
+                                <input type="radio" name="choice-radio">
+                                No
+                              </label>
+                            </div>
+                            <h2>هل المؤشر محدث؟</h2>
+                            <p>{{isupdated}}</p>
+                            <h2>الجهة المصدرة للمؤشر</h2>
+                            <p>{{partner}}</p>
+                            <h2>الرمز</h2>
+                            <h5>{{code}}</h5>
+                          </div>
+                        </div>
+
+
+                        <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                          <div class="left_question_inside">
+                            <h4>{{question}}</h4>
+                            <h2>التعريف</h2>
+                            <p>{{desc}}</p>
+                          </div>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Accordion Item 2 -->
+                <div class="accordion-item" id="home_t_ar">
+                  <h2 class="accordion-header" id="flush-headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                      {{target}}
+                    </button>
+                  </h2>
+                  <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                      <div class="row">
+                        <!-- Content -->
+                        <div class="col-xxl-4 col-xl-4 col-md-4 col-lg-4 text-start">
+                          <div class="arrow">
+                            <ul class="list-unstyled">
+                              <li class="list-inline-item"><a href="javascript:void(0);" ng-click="scrollTo(2, 1)" class="link next">&lt;</a> </li>
+                              <li class="list-inline-item"><a href="javascript:void(0);" ng-click="scrollTo(2, 1)" class="link prev" >&gt;</a> </li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div class="col-xxl-8 col-xl-8 col-lg-8 col-md-8 col-sm-12 text-end">
+                          <div class="inside-txt">
+                            <form class="row g-3 justify-content-end">
+                              <div class="col-auto question-name">
+                                <label for="inputPassword2" class="visually-hidden">Password</label>
+                                <input type="text" class="form-control" id="inputPassword2" placeholder="ما هو السؤال اليوم">
+                              </div>
+                              <div class="col-auto goto-btn">
+                                <button type="submit" class="btn btn-primary mb-3">Go to</button>
+                              </div>
+                            </form>
+                          </div>
+                        </div>
+
+                        <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                          <div class="question_inside_rightsec">
+                            <div class="yesno-range">
+                              <label>
+                                <input type="radio" name="choice-radio">
+                                Yes
+                              </label>
+                              <label>
+                                <input type="radio" name="choice-radio">
+                                No
+                              </label>
+                            </div>
+                            <h2>هل المؤشر محدث؟</h2>
+                            <p>{{isupdated}}</p>
+                            <h2>الجهة المصدرة للمؤشر</h2>
+                            <p>{{partner}}</p>
+                            <h2>الرمز</h2>
+                            <h5>{{code}}</h5>
+                          </div>
+                        </div>
+
+
+                        <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                          <div class="left_question_inside">
+                            <h4>{{question}}</h4>
+                            <h2>التعريف</h2>
+                            <p>{{desc}}</p>
+                          </div>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+            <div class="tab-pane fade" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab">...</div>
+            <div class="tab-pane fade" id="v-pills-messages" role="tabpanel" aria-labelledby="v-pills-messages-tab">...</div>
+            <div class="tab-pane fade" id="v-pills-settings" role="tabpanel" aria-labelledby="v-pills-settings-tab">...</div>
+
+          </div>
+          
+
+
+
+
+
+          <div class="nav flex-column nav-pills me-3 text-end animate__animated animate__slideInLeft animate__repeat-2 1" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+            <button class="nav-link active hvr-shutter-in-horizontal" id="v-pills-home-tab" data-bs-toggle="pill" data-bs-target="#v-pills-home" type="button" role="tab" aria-controls="v-pills-home" aria-selected="true">{{ target }}</button>
+            <button class="nav-link hvr-shutter-in-horizontal" id="v-pills-profile-tab" data-bs-toggle="pill" data-bs-target="#v-pills-profile" type="button" role="tab" aria-controls="v-pills-profile" aria-selected="false">تطوير استراتيجيات خاصة بقطاع تكنولوجيا المعلومات والاتصالات في الدول العربية.</button>
+            <button class="nav-link hvr-shutter-in-horizontal" id="v-pills-messages-tab" data-bs-toggle="pill" data-bs-target="#v-pills-messages" type="button" role="tab" aria-controls="v-pills-messages" aria-selected="false">تطوير استراتيجيات قطاعية رقمية خاصة بقطاعات بعينها في الدول العربية.</button>
+            <button class="nav-link hvr-shutter-in-horizontal" id="v-pills-settings-tab" data-bs-toggle="pill" data-bs-target="#v-pills-settings" type="button" role="tab" aria-controls="v-pills-settings" aria-selected="false">تطوير استراتيجيات قطاعية رقمية خاصة بقطاعات بعينها في الدول العربية.</button>
+          </div>
+         <!--  <div class="tab-content acordians-p animate__animated animate__slideInRight " id="v-pills-tabContent">
+
+
+            <div class="tab-pane fade show active" id="v-pills-home" role="tabpanel" aria-labelledby="v-pills-home-tab">
+              <div class="accordion accordion-flush datashw-p" id="accordionFlushExample">
+                <div class="accordion-item" id="home_bk">
+                  <h2 class="accordion-header" id="flush-headingOne">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                     Event Title
+                   </button>
+                 </h2>
+                 <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                  <div class="accordion-body">
+                    <div class="row">
+                      <div class="col-xxl-8 col-xl-8 col-lg-8 col-md-8 col-sm-12">
+                        <div class="inside-txt">
+                          <form class="row g-3">
+                            <div class="col-auto question-name">
+                              <label for="inputPassword2" class="visually-hidden">Password</label>
+                              <input type="text" class="form-control" id="inputPassword2" placeholder="what is the question today">
+                            </div>
+                            <div class="col-auto goto-btn">
+                              <button type="submit" class="btn btn-primary mb-3">Go to</button>
+                            </div>
+                          </form>
+                        </div>
+                      </div>
+
+
+                      <div class="col-xxl-4 col-xl-4 col-md-4 col-lg-4 text-end">
+                        <div class="arrow">
+                          <ul class="list-unstyled">
+                            <li class="list-inline-item"><a href="#home" class="link"><</a> </li>
+                            <li class="list-inline-item"><a href="" data-link="home_t" id="link2" class="link">></a> </li>
+                          </ul>
+                        </div>
+                        
+                      </div>
+
+
+                      <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                        <div class="question_inside_rightsec">
+                          <div class="yesno-range">
+                            <label>
+                              <input type="radio" name="choice-radio">
+                              Yes
+                            </label>
+                            <label>
+                              <input type="radio" name="choice-radio">
+                              No
+                            </label>
+                          </div>
+                          <h4>Current Status on track</h4>
+                          <h2>Evalaution</h2>
+                          <p>This project is made by mignificant progress overthe last yearkey milestone bein ievement</p>
+                          <h6>Achievements</h6>
+                          <h5>Launch the inital phase succcesefully</h5>
+                          <h5> 75% planed feature </h5>
+                          <h5> positive feedback from early user</h5>
+                        </div>
+                      </div>
+
+
+                      <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                        <div class="left_question_inside">
+                          <h4>What is the question</h4>
+                          <h2>Title details</h2>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  olor sitLorem ipsum ame</p>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  </p>
+                          <p>Lorem ipsum dolor sitLoremm ame</p>
+                          <h2>Title details</h2>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  olor sitLorem ipsum ame</p>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  </p>
+                          <p>Lorem ipsum dolor sitLoremm ame</p>
+                        </div>
+                      </div>
+
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item" id="home_t">
+                <h2 class="accordion-header" id="flush-headingTwo">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo" >
+                    Event Title Mandy
+                  </button>
+                </h2>
+                <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                  <div class="accordion-body" >
+                     <div class="row">
+                      <div class="col-xxl-8 col-xl-8 col-lg-8 col-md-8 col-sm-12">
+                        <div class="inside-txt">
+                          <form class="row g-3">
+                            <div class="col-auto question-name">
+                              <label for="inputPassword2" class="visually-hidden">Password</label>
+                              <input type="text" class="form-control" id="inputPassword2" placeholder="what is the question today">
+                            </div>
+                            <div class="col-auto goto-btn">
+                              <button type="submit" class="btn btn-primary mb-3">Go to</button>
+                            </div>
+                          </form>
+                        </div>
+                      </div>
+
+
+                      <div class="col-xxl-4 col-xl-4 col-md-4 col-lg-4 text-end">
+                        <div class="arrow">
+                          <ul class="list-unstyled">
+                            <li class="list-inline-item"><a href="#" data-link="home_bk" id="link1"><</a> </li>
+                            <li class="list-inline-item"><a href="#" data-link="home_nxt_t" id="link4">></a> </li>
+                          </ul>
+                        </div>
+                        
+                      </div>
+
+
+                      <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                        <div class="question_inside_rightsec">
+                          <div class="yesno-range">
+                            <label>
+                              <input type="radio" name="choice-radio">
+                              Yes
+                            </label>
+                            <label>
+                              <input type="radio" name="choice-radio">
+                              No
+                            </label>
+                          </div>
+                          <h4>Current Status on track</h4>
+                          <h2>Evalaution</h2>
+                          <p>This project is made by mignificant progress overthe last yearkey milestone bein ievement</p>
+                          <h6>Achievements</h6>
+                          <h5>Launch the inital phase succcesefully</h5>
+                          <h5> 75% planed feature </h5>
+                          <h5> positive feedback from early user</h5>
+                        </div>
+                      </div>
+
+
+                      <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                        <div class="left_question_inside">
+                          <h4>What is the question</h4>
+                          <h2>Title details</h2>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  olor sitLorem ipsum ame</p>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  </p>
+                          <p>Lorem ipsum dolor sitLoremm ame</p>
+                          <h2>Title details</h2>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  olor sitLorem ipsum ame</p>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  </p>
+                          <p>Lorem ipsum dolor sitLoremm ame</p>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item" id="home_nxt_t">
+                <h2 class="accordion-header" id="flush-headingThree">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree" id="next-lara">
+                    Event Title Lara
+                  </button>
+                </h2>
+                <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                  <div class="accordion-body">
+                     <div class="row">
+                      <div class="col-xxl-8 col-xl-8 col-lg-8 col-md-8 col-sm-12">
+                        <div class="inside-txt">
+                          <form class="row g-3">
+                            <div class="col-auto question-name">
+                              <label for="inputPassword2" class="visually-hidden">Password</label>
+                              <input type="text" class="form-control" id="inputPassword2" placeholder="what is the question today">
+                            </div>
+                            <div class="col-auto goto-btn">
+                              <button type="submit" class="btn btn-primary mb-3">Go to</button>
+                            </div>
+                          </form>
+                        </div>
+                      </div>
+
+
+                      <div class="col-xxl-4 col-xl-4 col-md-4 col-lg-4 text-end">
+                        <div class="arrow">
+                          <ul class="list-unstyled">
+                            <li class="list-inline-item"><a href="#" data-link="next-lara_t" id="link1" class="link"><</a> </li>
+                            <li class="list-inline-item"><a href="#">></a> </li>
+                          </ul>
+                        </div>
+                        
+                      </div>
+
+
+                      <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                        <div class="question_inside_rightsec">
+                          <div class="yesno-range">
+                            <label>
+                              <input type="radio" name="choice-radio">
+                              Yes
+                            </label>
+                            <label>
+                              <input type="radio" name="choice-radio">
+                              No
+                            </label>
+                          </div>
+                          <h4>Current Status on track</h4>
+                          <h2>Evalaution</h2>
+                          <p>This project is made by mignificant progress overthe last yearkey milestone bein ievement</p>
+                          <h6>Achievements</h6>
+                          <h5>Launch the inital phase succcesefully</h5>
+                          <h5> 75% planed feature </h5>
+                          <h5> positive feedback from early user</h5>
+                        </div>
+                      </div>
+
+
+                      <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                        <div class="left_question_inside">
+                          <h4>What is the question</h4>
+                          <h2>Title details</h2>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  olor sitLorem ipsum ame</p>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  </p>
+                          <p>Lorem ipsum dolor sitLoremm ame</p>
+                          <h2>Title details</h2>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  olor sitLorem ipsum ame</p>
+                          <p>Lorem ipsum dolor sitLorem ipsum dolor sit ame  </p>
+                          <p>Lorem ipsum dolor sitLoremm ame</p>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+          <div class="tab-pane fade" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab">...</div>
+          <div class="tab-pane fade" id="v-pills-messages" role="tabpanel" aria-labelledby="v-pills-messages-tab">...</div>
+          <div class="tab-pane fade" id="v-pills-settings" role="tabpanel" aria-labelledby="v-pills-settings-tab">...</div>
+        </div> -->
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!--slide-leftsec end -->
+
+<!-- fotter-start -->
+
+<div class="container-fluid foter-main text-start">
+  <div class="container">
+    <div class="row">
+      <div class="col-xxl-12 text-start">
+        <div class="fotter animate__animated animate__rollIn">
+          <ul class="list-unstyled">
+            <li class="list-inline-item hvr-grow"><a href=""> إلغاء </a>  </li>
+            <li class="list-inline-item hvr-grow"><a href=""> حفظ </a>  </li>
+            <li class="list-inline-item hvr-grow"><a href=""> إطبع</a>  </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- fotter-end -->
+<!-- Optional JavaScript; choose one of the two! -->
+
+<!-- Option 1: Bootstrap Bundle with Popper -->
+<script src="../../../node_modules\jquery\dist\jquery.min.js"></script>
+<script src="../../../node_modules\bootstrap\dist\js\bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+
+</body>
+</html>
